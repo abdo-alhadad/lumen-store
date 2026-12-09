@@ -5,6 +5,17 @@ a persisted cart, and a small checkout flow. Built as a portfolio piece for fron
 
 **Live:** https://abdo-alhadad.github.io/lumen-store/
 
+## Screenshots
+
+| Home | Product |
+| --- | --- |
+| ![Home page](screenshots/home-desktop.png) | ![Product page](screenshots/product-desktop.png) |
+
+<p align="center">
+  <img src="screenshots/home-mobile.png" width="240" alt="Home page on a phone" />
+  <img src="screenshots/mobile-catalog.png" width="240" alt="Catalog on a phone" />
+</p>
+
 ## What is in here
 
 - **Catalog from a real API.** The product list, search and product details come from the
