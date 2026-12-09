@@ -325,11 +325,11 @@ li {
 .hero::before {
   content: '';
   position: absolute;
-  top: -160px;
-  right: -120px;
-  width: 620px;
-  height: 620px;
-  background: radial-gradient(circle, rgba(233, 180, 76, 0.11), transparent 62%);
+  top: -260px;
+  right: -200px;
+  width: 760px;
+  height: 760px;
+  background: radial-gradient(circle, rgba(233, 180, 76, 0.07), transparent 65%);
   pointer-events: none;
 }
 
@@ -898,6 +898,10 @@ li {
   font-size: 13.5px;
 }
 
+.specs > div:last-child:nth-child(odd) {
+  grid-column: span 2;
+}
+
 .related {
   padding-top: 64px;
 }
@@ -1351,6 +1355,10 @@ li {
 
   .specs {
     grid-template-columns: 1fr;
+  }
+
+  .specs > div:last-child:nth-child(odd) {
+    grid-column: span 1;
   }
 
   .cart-line {
